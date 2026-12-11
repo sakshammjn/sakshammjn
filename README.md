@@ -11,7 +11,6 @@
   <a href="https://sakshammjn.dev/blogs"><img src="https://img.shields.io/badge/read_the_blog-161b22?style=flat-square&logo=rss&logoColor=ff6a3d" alt="blog" /></a>
   <a href="mailto:sakshammahajan2004@gmail.com"><img src="https://img.shields.io/badge/say_hi-161b22?style=flat-square&logo=gmail&logoColor=ff6a3d" alt="email" /></a>
   <a href="https://linkedin.com/in/sakshammjn"><img src="https://img.shields.io/badge/linkedin-161b22?style=flat-square&logo=linkedin&logoColor=ff6a3d" alt="LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=sakshammjn&label=you+are+visitor&color=161b22&style=flat-square" alt="visitor count" />
 </p>
 
 <br>
