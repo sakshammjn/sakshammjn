@@ -35,37 +35,7 @@ Right now I'm teaching myself cryptography from the ground up — Caesar ciphers
   </tr>
 </table>
 
-### `{ 03 }` found · filed · fixed
-
-<details>
-<summary><b>6 bugs I found in JSON Schema tools</b> — click to see each one and where its fix stands right now</summary>
-<br>
-
-| the bug | issue | fix | status |
-|:--|:--:|:--:|:--:|
-| Symbol-only searches matched every node in the graph | [#194](https://github.com/ioflux-org/studio-json-schema/issues/194) | [#195](https://github.com/ioflux-org/studio-json-schema/pull/195) | ![](https://img.shields.io/github/pulls/detail/state/ioflux-org/studio-json-schema/195?style=flat-square&label=) |
-| Clicking a node did nothing in the YAML editor | [#167](https://github.com/ioflux-org/studio-json-schema/issues/167) | [#175](https://github.com/ioflux-org/studio-json-schema/pull/175) | ![](https://img.shields.io/github/pulls/detail/state/ioflux-org/studio-json-schema/175?style=flat-square&label=) |
-| Emptying the editor left a stale graph behind | [#180](https://github.com/ioflux-org/studio-json-schema/issues/180) | [#188](https://github.com/ioflux-org/studio-json-schema/pull/188) | ![](https://img.shields.io/github/pulls/detail/state/ioflux-org/studio-json-schema/188?style=flat-square&label=) |
-| Search results went stale when the schema changed | [#244](https://github.com/ioflux-org/studio-json-schema/issues/244) | [#249](https://github.com/ioflux-org/studio-json-schema/pull/249) | ![](https://img.shields.io/github/pulls/detail/state/ioflux-org/studio-json-schema/249?style=flat-square&label=) |
-| Popups wouldn't scroll; fullscreen and edges ignored the theme | [#124](https://github.com/ioflux-org/studio-json-schema/issues/124) | [#129](https://github.com/ioflux-org/studio-json-schema/pull/129) | ![](https://img.shields.io/github/pulls/detail/state/ioflux-org/studio-json-schema/129?style=flat-square&label=) |
-| An error message outlived the feedback form on json-schema.org | [#2342](https://github.com/json-schema-org/website/issues/2342) | [#2348](https://github.com/json-schema-org/website/pull/2348) | ![](https://img.shields.io/github/pulls/detail/state/json-schema-org/website/2348?style=flat-square&label=) |
-
-</details>
-
-### `{ 04 }` latest writing <sub>— pulled from my site every day</sub>
-
-<!-- WRITING:START -->
-<a href="https://sakshammjn.dev/blogs/omarchy-dual-boot"><b>Installed in 21.65 Seconds</b></a> <sub>· dec 2026</sub><br>
-<sub>How I dual-booted Omarchy without a working pen drive, and what AI did (and didn't) do for me.</sub>
-<br><br>
-<a href="https://sakshammjn.dev/blogs/hello-namaste-bonjour-privet"><b>Hello, नमस्ते, Bonjour, Привет</b></a> <sub>· nov 2026</sub><br>
-<sub>Why I keep learning languages I'll never be perfect at.</sub>
-<br><br>
-<a href="https://sakshammjn.dev/blogs/boring-technology"><b>In Praise of Boring Technology</b></a> <sub>· jul 2026</sub><br>
-<sub>The unglamorous case for tools whose bugs have already been found by someone else.</sub>
-<!-- WRITING:END -->
-
-### `{ 05 }` shipping
+### `{ 03 }` shipping
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg" />
@@ -73,7 +43,7 @@ Right now I'm teaching myself cryptography from the ground up — Caesar ciphers
   <img src="assets/activity-dark.svg" alt="My GitHub contributions over the last year" width="100%" />
 </picture>
 
-### `{ 06 }` tools of the trade
+### `{ 04 }` tools of the trade
 
 <p>
   <img src="https://skillicons.dev/icons?i=cs,cpp,py,ts,java,react,nodejs,dotnet,postgres,mysql,mongodb,docker,linux,git,githubactions&theme=dark&perline=15" alt="C#, C++, Python, TypeScript, Java, React, Node.js, .NET, PostgreSQL, MySQL, MongoDB, Docker, Linux, Git, GitHub Actions" />
@@ -81,4 +51,4 @@ Right now I'm teaching myself cryptography from the ground up — Caesar ciphers
 
 <br>
 
-<p align="center"><sub>the graph and the writing list rebuild themselves every day · <a href="https://sakshammjn.dev">sakshammjn.dev</a></sub></p>
+<p align="center"><sub>the graph rebuilds itself every day · <a href="https://sakshammjn.dev">sakshammjn.dev</a></sub></p>

@@ -3,7 +3,6 @@
  *   - assets/activity-dark.svg / activity-light.svg — the last year of
  *     contributions as an ember dot-grid (same look as sakshammjn.dev),
  *     with streak stats, drawn from GitHub's GraphQL API
- *   - the "latest writing" list in README.md, from sakshammjn.dev/rss.xml
  *
  * Run by .github/workflows/build.yml every day; locally:
  *   GITHUB_TOKEN=$(gh auth token) node scripts/build.mjs
@@ -14,7 +13,6 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const USER = 'sakshammjn'
-const FEED = 'https://sakshammjn.dev/rss.xml'
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const token = process.env.GITHUB_TOKEN
 if (!token) throw new Error('GITHUB_TOKEN is required')
@@ -137,40 +135,4 @@ for (const [name, t] of Object.entries(THEMES)) {
   fs.writeFileSync(path.join(root, 'assets', `activity-${name}.svg`), svg(t))
 }
 
-/* ---------------- latest writing ---------------- */
-
-const decode = (s) =>
-  s
-    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
-    .replace(/&apos;/g, "'")
-    .replace(/&quot;/g, '"')
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>')
-    .replace(/&amp;/g, '&')
-    .trim()
-const tag = (item, name) => decode(item.match(new RegExp(`<${name}>([\\s\\S]*?)</${name}>`))?.[1] ?? '')
-
-const rss = await (await fetch(FEED)).text()
-const posts = [...rss.matchAll(/<item>([\s\S]*?)<\/item>/g)].slice(0, 3).map(([, item]) => ({
-  title: tag(item, 'title'),
-  link: tag(item, 'link'),
-  description: tag(item, 'description'),
-  date: new Date(tag(item, 'pubDate'))
-    .toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' })
-    .toLowerCase(),
-}))
-
-if (posts.length) {
-  const list = posts
-    .map((p) => `<a href="${p.link}"><b>${p.title}</b></a> <sub>· ${p.date}</sub><br>\n<sub>${p.description}</sub>`)
-    .join('\n<br><br>\n')
-  const readmePath = path.join(root, 'README.md')
-  const readme = fs.readFileSync(readmePath, 'utf8')
-  const next = readme.replace(
-    /(<!-- WRITING:START -->)[\s\S]*?(<!-- WRITING:END -->)/,
-    `$1\n${list}\n$2`,
-  )
-  fs.writeFileSync(readmePath, next)
-}
-
-console.log(`contributions ${cal.totalContributions} · longest ${longest} · current ${current} · posts ${posts.length}`)
+console.log(`contributions ${cal.totalContributions} · longest ${longest} · current ${current}`)
