@@ -21,8 +21,8 @@ Hackathons with strangers from five countries, a blog where every post is someth
 <p>
   <a href="https://github.com/sakshammjn/hackatom"><img src="assets/card-aspire.svg" alt="Aspire — top 5 of 21 at HackAtom, Russia" width="49%" /></a>
   <a href="https://github.com/sakshammjn/ai-generated-quiz"><img src="assets/card-learnova.svg" alt="Learnova — top 10 of 2,100 at Odoo × SVNIT" width="49%" /></a>
-  <a href="https://github.com/sakshammjn/phishing-website-ml-backend"><img src="assets/card-phishing.svg" alt="Phishing detector" width="49%" /></a>
-  <a href="https://github.com/sakshammjn/wimpys-list-chrome-extension"><img src="assets/card-wimpy.svg" alt="Wimpy's List" width="49%" /></a>
+  <a href="https://github.com/sakshammjn/omarchy-translate"><img src="assets/card-translator.svg" alt="Translator — a live translation popup for the Omarchy shell" width="49%" /></a>
+  <a href="https://github.com/sakshammjn/omarchy-ports"><img src="assets/card-ports.svg" alt="Ports — see what's listening on your machine and stop it, an Omarchy shell plugin" width="49%" /></a>
 </p>
 
 <br>

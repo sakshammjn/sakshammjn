@@ -47,8 +47,8 @@ for (const [n, label] of [['01', 'about'], ['02', 'projects'], ['03', "let's con
 const cards = [
   ['aspire', 'HACKATOM, RUSSIA · TOP 5 OF 21', 'Aspire', ['Turns nuclear-isotope economics into live', 'predictions anyone can poke at. 36 hours.'], 'TYPESCRIPT · REACT · PYTHON · SCIKIT-LEARN'],
   ['learnova', 'ODOO × SVNIT · TOP 10 OF 2,100', 'Learnova', ['Get a question wrong, get the exact video', 'that fixes it, then a fresh AI quiz.'], 'REACT · NODE.JS · MONGODB'],
-  ['phishing', 'SECURITY × MACHINE LEARNING', 'Phishing detector', ['Reads a URL the way a suspicious friend', 'would: structure, domain, content.'], 'PYTHON · SCIKIT-LEARN'],
-  ['wimpy', 'CHROME EXTENSION', "Wimpy's List", ['A hand-drawn to-do list that lives in your', 'browser and makes a very satisfying sound.'], 'MANIFEST V3 · WEB AUDIO · VANILLA JS'],
+  ['translator', 'OMARCHY SHELL PLUGIN', 'Translator', ['Press a key, type or paste, and the', 'translation appears as you type.'], 'QML · QUICKSHELL · JAVASCRIPT'],
+  ['ports', 'OMARCHY SHELL PLUGIN', 'Ports', ["See what's listening on your machine", 'and stop it, right from the keyboard.'], 'QML · QUICKSHELL · PYTHON'],
 ]
 for (const [id, eyebrow, name, lines, stack] of cards) {
   out(`card-${id}.svg`, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 270" width="590" height="270" role="img" aria-label="${esc(name)}">
